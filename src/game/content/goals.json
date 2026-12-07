@@ -1,0 +1,47 @@
+[
+  {
+    "id": "estreia",
+    "title": "Mostrar serviço",
+    "targets": {
+      "work": 2,
+      "meeting": 1
+    },
+    "xp": 50
+  },
+  {
+    "id": "suporte",
+    "title": "Plantão da gambiarra",
+    "targets": {
+      "fix": 3,
+      "coffee": 2
+    },
+    "xp": 55
+  },
+  {
+    "id": "equilibrio",
+    "title": "Existe vida após as 17h",
+    "targets": {
+      "gym": 2,
+      "game": 1
+    },
+    "xp": 50
+  },
+  {
+    "id": "contatos",
+    "title": "Rádio corredor",
+    "targets": {
+      "talk": 3,
+      "meeting": 1
+    },
+    "xp": 60
+  },
+  {
+    "id": "dupla",
+    "title": "Diploma e boleto",
+    "targets": {
+      "study": 2,
+      "gig": 1
+    },
+    "xp": 55
+  }
+]

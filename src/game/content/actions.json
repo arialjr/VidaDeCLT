@@ -1,0 +1,174 @@
+[
+  {
+    "id": "work",
+    "name": "Trabalhar",
+    "minutes": 240,
+    "period": "office",
+    "stats": {
+      "energy": -26,
+      "mental": -8,
+      "performance": 6,
+      "technicalRep": 2,
+      "hrSuspicion": -3
+    },
+    "xp": 22,
+    "cash": 0,
+    "result": "A planilha fechou. Você, por pouco."
+  },
+  {
+    "id": "fix",
+    "name": "Resolver urgência",
+    "minutes": 120,
+    "period": "office",
+    "stats": {
+      "energy": -22,
+      "mental": -6,
+      "performance": 3,
+      "technicalRep": 7,
+      "bossRep": 3
+    },
+    "xp": 16,
+    "cash": 0,
+    "result": "Era só desligar e ligar. Fica entre nós."
+  },
+  {
+    "id": "coffee",
+    "name": "Tomar café",
+    "minutes": 15,
+    "period": "office",
+    "stats": {
+      "energy": 16,
+      "mental": 4
+    },
+    "xp": 0,
+    "cash": 0,
+    "result": "Café passado às oito. De ontem."
+  },
+  {
+    "id": "talk",
+    "name": "Conversar",
+    "minutes": 30,
+    "period": "office",
+    "stats": {
+      "energy": -4,
+      "mental": 5,
+      "networking": 2,
+      "bossRep": 1
+    },
+    "xp": 4,
+    "cash": 0,
+    "result": "A rádio corredor sabe quem vai sair antes do próprio RH."
+  },
+  {
+    "id": "fake",
+    "name": "Fingir trabalho",
+    "minutes": 120,
+    "period": "office",
+    "stats": {
+      "energy": -2,
+      "mental": 9,
+      "hrSuspicion": 12,
+      "performance": -3
+    },
+    "xp": 0,
+    "cash": 0,
+    "result": "O mouse rodou 3 km hoje."
+  },
+  {
+    "id": "meeting",
+    "name": "Batalha de reunião",
+    "minutes": 60,
+    "period": "office",
+    "stats": {
+      "energy": -10
+    },
+    "xp": 0,
+    "cash": 0,
+    "result": "A chefia compartilhou a tela. E a pressão."
+  },
+  {
+    "id": "overtime",
+    "name": "Hora extra",
+    "minutes": 120,
+    "period": "extra",
+    "stats": {
+      "energy": -27,
+      "mental": -15,
+      "bossRep": 6,
+      "performance": 3
+    },
+    "xp": 12,
+    "cash": 8500,
+    "result": "Sua cadeira já te chama de família."
+  },
+  {
+    "id": "study",
+    "name": "Fazer curso",
+    "minutes": 120,
+    "period": "free",
+    "stats": {
+      "energy": -15,
+      "mental": -4,
+      "competence": 1
+    },
+    "xp": 24,
+    "cash": 0,
+    "result": "Mais um certificado para o mural da sala."
+  },
+  {
+    "id": "gym",
+    "name": "Academia",
+    "minutes": 60,
+    "period": "free",
+    "stats": {
+      "energy": -12,
+      "health": 6,
+      "mental": 7
+    },
+    "xp": 5,
+    "cash": 0,
+    "result": "Pelo menos aqui o peso está na etiqueta."
+  },
+  {
+    "id": "game",
+    "name": "Videogame",
+    "minutes": 120,
+    "period": "free",
+    "stats": {
+      "energy": -5,
+      "mental": 18,
+      "satisfaction": 8
+    },
+    "xp": 0,
+    "cash": 0,
+    "result": "Você abriu um simulador de trabalho. Por vontade própria."
+  },
+  {
+    "id": "gig",
+    "name": "Fazer um freela",
+    "minutes": 180,
+    "period": "free",
+    "stats": {
+      "energy": -30,
+      "mental": -12,
+      "satisfaction": -4
+    },
+    "xp": 10,
+    "cash": 13000,
+    "result": "“Só mais um ajustezinho” entrou na fatura."
+  },
+  {
+    "id": "rest",
+    "name": "Descansar",
+    "minutes": 90,
+    "period": "free",
+    "stats": {
+      "energy": 18,
+      "mental": 10,
+      "satisfaction": 4
+    },
+    "xp": 0,
+    "cash": 0,
+    "result": "O grupo do trabalho está no mudo. Paz."
+  }
+]

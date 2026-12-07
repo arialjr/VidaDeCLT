@@ -1,0 +1,108 @@
+{
+  "profiles": [
+    {
+      "id": "esforcado",
+      "name": "Esforçado",
+      "description": "Aprende rápido, mas leva o trabalho para casa.",
+      "stats": {
+        "competence": 85,
+        "charisma": 40,
+        "networking": 50,
+        "cunning": 35,
+        "resilience": 60
+      },
+      "xpBonus": 0.15
+    }
+  ],
+  "companies": [
+    {
+      "id": "gambiarra",
+      "name": "Gambiarra Technologies",
+      "sector": "Tecnologia",
+      "culture": "Aqui todo mundo é dono. Menos na divisão dos lucros.",
+      "entry": "intern",
+      "boss": "vera",
+      "peer": "beto",
+      "vacancies": true
+    }
+  ],
+  "roles": [
+    {
+      "id": "intern",
+      "name": "Estagiário",
+      "salary": 120000,
+      "next": "assistant"
+    },
+    {
+      "id": "assistant",
+      "name": "Auxiliar",
+      "salary": 180000
+    }
+  ],
+  "npcs": [
+    {
+      "id": "beto",
+      "name": "Beto",
+      "role": "Analista",
+      "trait": "Sumido",
+      "company": "gambiarra"
+    },
+    {
+      "id": "vera",
+      "name": "Vera",
+      "role": "Supervisora",
+      "trait": "Microgerente",
+      "company": "gambiarra"
+    }
+  ],
+  "skills": [
+    {
+      "id": "excel",
+      "name": "Excel Supremo",
+      "description": "Trabalhar leva 30 min a menos.",
+      "action": "work",
+      "minutes": -30
+    },
+    {
+      "id": "tato",
+      "name": "Escuta ativa",
+      "description": "Conversar rende mais 4 de reputação com a chefia.",
+      "action": "talk",
+      "stats": {
+        "bossRep": 4
+      }
+    },
+    {
+      "id": "limites",
+      "name": "Limites saudáveis",
+      "description": "Trabalhar custa menos 4 de saúde mental.",
+      "action": "work",
+      "stats": {
+        "mental": 4
+      },
+      "requires": "excel"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "caneca",
+      "name": "Caneca do mês",
+      "price": 18000,
+      "description": "O primeiro café do dia recupera mais 5 de energia.",
+      "action": "coffee",
+      "stats": {
+        "energy": 5
+      }
+    },
+    {
+      "id": "fone",
+      "name": "Fone antirreunião",
+      "price": 45000,
+      "description": "Resolver urgências custa menos 6 de energia.",
+      "action": "fix",
+      "stats": {
+        "energy": 6
+      }
+    }
+  ]
+}

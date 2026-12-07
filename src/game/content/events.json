@@ -1,0 +1,524 @@
+[
+  {
+    "id": "sexta",
+    "title": "Sexta-feira, 16h58",
+    "description": "Vera surge de mochila nas costas. “Coisa rápida, dá pra entregar hoje?” Ela já chamou o elevador.",
+    "choices": [
+      {
+        "id": "yes",
+        "label": "Ficar até terminar",
+        "result": "Vera mandou um joinha da praia.",
+        "stats": {
+          "energy": -25,
+          "mental": -15,
+          "bossRep": 20
+        },
+        "cash": 15000,
+        "minutes": 120
+      },
+      {
+        "id": "no",
+        "label": "Já tenho compromisso",
+        "result": "Seu compromisso com o sofá foi um sucesso.",
+        "stats": {
+          "mental": 15,
+          "bossRep": -10
+        }
+      },
+      {
+        "id": "script",
+        "label": "Automatizar com Python",
+        "result": "O script levou vinte minutos. A notícia levou dois.",
+        "stats": {
+          "energy": -5,
+          "mental": 5,
+          "bossRep": 15
+        },
+        "minutes": 20,
+        "conditions": [
+          {
+            "type": "minStat",
+            "stat": "competence",
+            "value": 80
+          }
+        ],
+        "delay": {
+          "days": 3,
+          "result": "Vera descobriu que você automatiza. Chegaram outras 14 planilhas.",
+          "stats": {
+            "energy": -17,
+            "mental": -7
+          },
+          "cash": 0
+        }
+      },
+      {
+        "id": "escape",
+        "label": "Ir ao banheiro",
+        "result": "A catraca registrou sua fuga.",
+        "stats": {
+          "mental": 10,
+          "bossRep": -5,
+          "hrSuspicion": 15
+        }
+      }
+    ],
+    "weight": 10,
+    "cooldown": 12,
+    "rarity": "Incomum",
+    "conditions": [
+      {
+        "type": "weekday",
+        "value": 5
+      }
+    ],
+    "trigger": "closing",
+    "company": "gambiarra"
+  },
+  {
+    "id": "email",
+    "title": "Isso dava um e-mail",
+    "description": "Chegou o convite de pré-alinhamento do alinhamento. A pauta é definir a pauta.",
+    "choices": [
+      {
+        "id": "join",
+        "label": "Participar de verdade",
+        "result": "Você virou responsável pela ata.",
+        "stats": {
+          "energy": -15,
+          "mental": -10,
+          "bossRep": 10
+        },
+        "xp": 20
+      },
+      {
+        "id": "agree",
+        "label": "“É bem isso, Vera!”",
+        "result": "Você ainda nem sabe o que é isso.",
+        "stats": {
+          "energy": -5,
+          "mental": -5,
+          "bossRep": 20,
+          "hrSuspicion": 5
+        }
+      },
+      {
+        "id": "why",
+        "label": "Perguntar qual é a pauta",
+        "result": "Três pessoas agradeceram no privado.",
+        "stats": {
+          "mental": 5,
+          "bossRep": -10,
+          "networking": 5
+        }
+      },
+      {
+        "id": "play",
+        "label": "Jogar escondido",
+        "result": "Você esqueceu de parar de compartilhar.",
+        "stats": {
+          "mental": 15,
+          "hrSuspicion": 25
+        }
+      }
+    ],
+    "weight": 10,
+    "cooldown": 6,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "office",
+    "company": "gambiarra"
+  },
+  {
+    "id": "beto",
+    "title": "Cadê o Beto?",
+    "description": "O cliente está na linha. Beto está online, mas a mochila dele está no futebol.",
+    "choices": [
+      {
+        "id": "cover",
+        "label": "Cobrir o colega",
+        "result": "Beto te deve uma. Tem até testemunha.",
+        "stats": {
+          "bossRep": -5,
+          "hrSuspicion": 5
+        },
+        "bond": {
+          "id": "beto",
+          "value": 20
+        },
+        "delay": {
+          "days": 2,
+          "result": "Beto pagou a dívida e adiantou seu relatório.",
+          "stats": {
+            "performance": 9,
+            "energy": 12
+          },
+          "cash": 0
+        }
+      },
+      {
+        "id": "tell",
+        "label": "Mostrar o story do campo",
+        "result": "O time do Beto perdeu um amigo.",
+        "stats": {
+          "mental": -5,
+          "bossRep": 15
+        },
+        "bond": {
+          "id": "beto",
+          "value": -20
+        }
+      },
+      {
+        "id": "do",
+        "label": "Assumir a entrega",
+        "result": "O cliente pagou o bônus direto pra você.",
+        "stats": {
+          "energy": -20,
+          "mental": -5,
+          "bossRep": 14
+        },
+        "cash": 10000,
+        "minutes": 45
+      },
+      {
+        "id": "hide",
+        "label": "Sair para procurar",
+        "result": "Agora existem dois funcionários desaparecidos.",
+        "stats": {
+          "mental": 10,
+          "bossRep": -5,
+          "hrSuspicion": 20
+        }
+      }
+    ],
+    "weight": 10,
+    "cooldown": 6,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "office",
+    "company": "gambiarra"
+  },
+  {
+    "id": "clima",
+    "title": "Pesquisa anônima",
+    "description": "“Queremos ouvir você!” O primeiro campo obrigatório é o CPF.",
+    "choices": [
+      {
+        "id": "real",
+        "label": "Falar tudo",
+        "result": "Seu texto virou estudo de caso. Com foto.",
+        "stats": {
+          "mental": 10,
+          "bossRep": -15,
+          "hrSuspicion": 12
+        }
+      },
+      {
+        "id": "best",
+        "label": "Dar nota dez",
+        "result": "A empresa ganhou um selo. Você ganhou gastrite.",
+        "stats": {
+          "mental": -10,
+          "bossRep": 15
+        }
+      },
+      {
+        "id": "idea",
+        "label": "Pedir um filtro de água",
+        "result": "A ideia entrou no orçamento de 2042.",
+        "stats": {
+          "energy": -5,
+          "bossRep": 5,
+          "technicalRep": 3
+        }
+      }
+    ],
+    "weight": 7,
+    "cooldown": 10,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "office"
+  },
+  {
+    "id": "freela",
+    "title": "Freela inesperado",
+    "description": "Sua prima precisa de um site “igualzinho a um banco, só que simples”. Para ontem.",
+    "choices": [
+      {
+        "id": "yes",
+        "label": "Pegar o projeto",
+        "result": "O fim de semana virou um boleto pago.",
+        "stats": {
+          "energy": -25,
+          "mental": -10
+        },
+        "minutes": 180,
+        "cash": 45000
+      },
+      {
+        "id": "rest",
+        "label": "Desligar o celular",
+        "result": "A soneca foi remunerada em paz.",
+        "stats": {
+          "energy": 10,
+          "mental": 10
+        }
+      },
+      {
+        "id": "refer",
+        "label": "Indicar o Beto",
+        "result": "Até comissão de indicação ele conseguiu.",
+        "stats": {
+          "networking": 4
+        },
+        "cash": 12000,
+        "bond": {
+          "id": "beto",
+          "value": 12
+        },
+        "conditions": [
+          {
+            "type": "friend",
+            "id": "beto",
+            "value": 10
+          }
+        ]
+      }
+    ],
+    "weight": 9,
+    "cooldown": 10,
+    "rarity": "Incomum",
+    "conditions": [],
+    "trigger": "free"
+  },
+  {
+    "id": "impressora",
+    "title": "A impressora sentiu medo",
+    "description": "Faltam cinco minutos para a visita da diretoria. A impressora está mastigando o organograma.",
+    "choices": [
+      {
+        "id": "fix",
+        "label": "Tentar salvar o papel",
+        "result": "Você salvou até o cargo que estava dobrado.",
+        "stats": {
+          "technicalRep": 12,
+          "performance": 6
+        },
+        "minutes": 15,
+        "test": {
+          "stat": "competence",
+          "difficulty": 60,
+          "failure": "A diretoria recebeu um origami.",
+          "stats": {
+            "performance": -6,
+            "mental": -6
+          }
+        }
+      },
+      {
+        "id": "pdf",
+        "label": "Mandar o PDF",
+        "result": "A diretoria pediu para imprimir o e-mail.",
+        "stats": {
+          "mental": -4,
+          "bossRep": 3
+        }
+      },
+      {
+        "id": "call",
+        "label": "Pedir ajuda ao Beto",
+        "result": "Ele conhece o botão secreto desde 2011.",
+        "stats": {
+          "technicalRep": 6,
+          "mental": 6
+        },
+        "conditions": [
+          {
+            "type": "friend",
+            "id": "beto",
+            "value": 10
+          }
+        ],
+        "bond": {
+          "id": "beto",
+          "value": -5
+        }
+      }
+    ],
+    "weight": 10,
+    "cooldown": 6,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "office",
+    "company": "gambiarra"
+  },
+  {
+    "id": "bolo",
+    "title": "A vaquinha do andar",
+    "description": "Você foi incluído no grupo “Niver da Vera 🎂”. O presente custa mais que a sua cadeira.",
+    "choices": [
+      {
+        "id": "pay",
+        "label": "Entrar na vaquinha",
+        "result": "Seu nome saiu em negrito no cartão.",
+        "stats": {
+          "bossRep": 8,
+          "networking": 4
+        },
+        "cash": -6500
+      },
+      {
+        "id": "write",
+        "label": "Escrever o cartão",
+        "result": "“Que todos seus sonhos se realizem fora do expediente.”",
+        "stats": {
+          "mental": 4,
+          "networking": 2
+        }
+      },
+      {
+        "id": "leave",
+        "label": "Sair do grupo",
+        "result": "Vera adicionou você novamente.",
+        "stats": {
+          "hrSuspicion": 4,
+          "mental": 8
+        }
+      }
+    ],
+    "weight": 9,
+    "cooldown": 9,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "office",
+    "company": "gambiarra"
+  },
+  {
+    "id": "creditos",
+    "title": "Slide sem autor",
+    "description": "Seu gráfico virou a capa da apresentação do Beto. Ele esqueceu um pequeno detalhe. Seu nome.",
+    "choices": [
+      {
+        "id": "claim",
+        "label": "Pedir os créditos na sala",
+        "result": "Agora a diretoria sabe seu nome. O Beto também.",
+        "stats": {
+          "technicalRep": 12,
+          "bossRep": 4
+        },
+        "bond": {
+          "id": "beto",
+          "value": -12
+        }
+      },
+      {
+        "id": "neg",
+        "label": "Combinar uma apresentação em dupla",
+        "result": "A apresentação durou o dobro. O aplauso também.",
+        "stats": {
+          "networking": 6,
+          "mental": -4
+        },
+        "bond": {
+          "id": "beto",
+          "value": 10
+        },
+        "xp": 28
+      },
+      {
+        "id": "post",
+        "label": "Fazer uma indireta",
+        "result": "“Tem gente que é Ctrl+C até na vida.”",
+        "stats": {
+          "mental": 12,
+          "hrSuspicion": 8
+        }
+      }
+    ],
+    "weight": 6,
+    "cooldown": 8,
+    "rarity": "Incomum",
+    "conditions": [],
+    "trigger": "office",
+    "company": "gambiarra"
+  },
+  {
+    "id": "bonus",
+    "title": "PIX misterioso",
+    "description": "Financeiro depositou um bônus no seu nome. No grupo, ninguém sabe de nada.",
+    "choices": [
+      {
+        "id": "ask",
+        "label": "Conferir com o financeiro",
+        "result": "Era seu mesmo! O financeiro se emocionou com a pergunta.",
+        "stats": {
+          "bossRep": 12,
+          "hrSuspicion": -10
+        },
+        "cash": 28000
+      },
+      {
+        "id": "keep",
+        "label": "Guardar e torcer",
+        "result": "O dinheiro caiu. A dúvida ficou.",
+        "stats": {
+          "mental": -5
+        },
+        "cash": 45000,
+        "delay": {
+          "days": 4,
+          "result": "O financeiro pediu parte do bônus de volta. Parcelou a vergonha.",
+          "stats": {
+            "hrSuspicion": 8
+          },
+          "cash": -25000
+        }
+      }
+    ],
+    "weight": 2,
+    "cooldown": 24,
+    "rarity": "Raro",
+    "conditions": [
+      {
+        "type": "minStat",
+        "stat": "performance",
+        "value": 65
+      }
+    ],
+    "trigger": "office"
+  },
+  {
+    "id": "churras",
+    "title": "Churrasco na laje",
+    "description": "A galera está reunida. Alguém trouxe uma caixa de som e três opiniões sobre sua carreira.",
+    "choices": [
+      {
+        "id": "go",
+        "label": "Levar o pão de alho",
+        "result": "Até o tio do concurso público te deixou em paz.",
+        "stats": {
+          "mental": 16,
+          "satisfaction": 10,
+          "networking": 3
+        },
+        "cash": -3200,
+        "minutes": 60
+      },
+      {
+        "id": "skip",
+        "label": "Ficar de boa",
+        "result": "O ventilador, o sofá e ninguém perguntando do salário.",
+        "stats": {
+          "energy": 10,
+          "mental": 5
+        }
+      }
+    ],
+    "weight": 8,
+    "cooldown": 7,
+    "rarity": "Comum",
+    "conditions": [],
+    "trigger": "free"
+  }
+]

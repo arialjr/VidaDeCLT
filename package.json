@@ -1,0 +1,44 @@
+{
+  "name": "clt-simulator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "build": "tsc --noEmit && vite build --configLoader runner",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src e2e",
+    "test": "vitest run --configLoader runner",
+    "e2e": "playwright test",
+    "preview": "vite preview --configLoader runner"
+  },
+  "dependencies": {
+    "@fontsource/jersey-10": "^5.2.5",
+    "@fontsource-variable/nunito-sans": "^5.2.5",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "^5.0.10",
+    "zod": "^4.3.5",
+    "idb": "^8.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.58.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "fake-indexeddb": "^6.2.5",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.54.0",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.18",
+    "prettier": "^3.8.0"
+  }
+}
